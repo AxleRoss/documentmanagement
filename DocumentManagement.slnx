@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="DocumentManagement.Api/DocumentManagement.Api.csproj" />
+    <Project Path="DocumentManagement.Application/DocumentManagement.Application.csproj" />
+    <Project Path="DocumentManagement.Domain/DocumentManagement.Domain.csproj" />
+    <Project Path="DocumentManagement.Infrastructure/DocumentManagement.Infrastructure.csproj" />
+    <Project Path="DocumentManagement.Web/DocumentManagement.Web.csproj" />
+  </Folder>
+</Solution>
